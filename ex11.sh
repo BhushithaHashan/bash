@@ -1,6 +1,6 @@
 #!/bin/bash
 if ! grep -q "bash" "/etc/passwd";then
-	:
-else
 	echo "no bash user";
+else
+	echo "bash user";
 fi
